@@ -107,7 +107,7 @@ namespace Udacity.AzureAiEngineer.EnrichingData
 
                 try
                 {
-                    responseRecord.Data = GetColors(record).Result;
+                     responseRecord.Data = await GetColors(record);                
                 }
                 catch (Exception e)
                 {
